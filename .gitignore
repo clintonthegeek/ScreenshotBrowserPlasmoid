@@ -1,0 +1,7 @@
+kdesrc
+refapp
+src/
+docs/
+cl.sh
+*.plasmoid
+*.tar.gz

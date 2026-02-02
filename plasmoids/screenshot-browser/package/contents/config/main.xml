@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <group name="General">
+        <entry name="folderPaths" type="StringList">
+            <default></default>
+        </entry>
+        <entry name="folderLabels" type="StringList">
+            <default></default>
+        </entry>
+        <entry name="maxItems" type="Int">
+            <default>9</default>
+        </entry>
+        <entry name="jpegQualityHigh" type="Int">
+            <default>85</default>
+        </entry>
+        <entry name="jpegQualityLow" type="Int">
+            <default>30</default>
+        </entry>
+    </group>
+</kcfg>

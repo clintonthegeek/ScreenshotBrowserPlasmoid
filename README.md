@@ -11,48 +11,40 @@ A panel widget for KDE Plasma 6 that shows recent screenshots as a thumbnail gri
 - Right-click context menu: Open, Open Containing Folder, Copy File Path
 - Pin-open button to keep the popup visible
 - Configurable grid size and JPEG quality settings
-- Defaults to `~/Pictures/Screenshots` with no configuration needed
+- Defaults to ~/Pictures/Screenshots with no configuration needed
 
 ## Dependencies
 
 - KDE Plasma 6
-- ImageMagick (`magick` command) — used for JPEG conversion
+- ImageMagick (magick command) — used for JPEG conversion
 
 On Arch/Manjaro:
 
-```sh
-sudo pacman -S imagemagick
-```
+    sudo pacman -S imagemagick
 
 ## Install from .plasmoid File
 
-Download `screenshot-browser.plasmoid` from the [Releases](https://github.com/clintonthegeek/ScreenshotBrowserPlasmoid/releases) page or build it yourself (see below), then:
+Download screenshot-browser.plasmoid from the Releases page or build it yourself (see below), then:
 
-```sh
-kpackagetool6 -t Plasma/Applet -i screenshot-browser.plasmoid
-```
+    kpackagetool6 -t Plasma/Applet -i screenshot-browser.plasmoid
 
-Or right-click your desktop/panel, choose **Add Widgets...**, click **Get New Widgets... > Install Widget From Local File**, and select the `.plasmoid` file.
+Or right-click your desktop/panel, choose Add Widgets..., click Get New Widgets... > Install Widget From Local File, and select the .plasmoid file.
 
 ## Install from KDE Store
 
-In Plasma, right-click your desktop or panel, choose **Add Widgets... > Get New Widgets... > Download New Widgets**, and search for **Screenshot Browser**.
+In Plasma, right-click your desktop or panel, choose Add Widgets... > Get New Widgets... > Download New Widgets, and search for Screenshot Browser.
 
 ## Build / Package
 
-```sh
-./package.sh
-```
+    ./package.sh
 
-This produces `screenshot-browser.plasmoid` in the project root. It is a zip of `plasmoids/screenshot-browser/package/` — the format expected by `kpackagetool6` and the KDE Store.
+This produces screenshot-browser.plasmoid in the project root. It is a zip of plasmoids/screenshot-browser/package/ — the format expected by kpackagetool6 and the KDE Store.
 
 ## Development Install
 
 To symlink the package directory for live development:
 
-```sh
-kpackagetool6 -t Plasma/Applet -i plasmoids/screenshot-browser/package
-```
+    kpackagetool6 -t Plasma/Applet -i plasmoids/screenshot-browser/package
 
 Then restart plasmashell or log out/in to pick up changes.
 

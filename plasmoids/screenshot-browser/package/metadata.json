@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "clinton@concernednetizen.com",
+                "Name": "Clinton Ignatov"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Browse and drag recent screenshots from ~/Pictures/Screenshots",
+        "Icon": "applets-screenshooter",
+        "Id": "com.github.clinton.screenshot-browser",
+        "Name": "Screenshot Browser",
+        "Version": "1.3",
+        "BugReportUrl": "https://github.com/clintonthegeek/ScreenshotBrowserPlasmoid/issues",
+        "Website": "https://github.com/clintonthegeek/ScreenshotBrowserPlasmoid"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
